@@ -1,7 +1,5 @@
 Los elementos trabajados son los siguientes:
 
-- [Objetivos](Objetivos)
-- [Criterios de Éxito](Criterios-de-Exito)
-- [Actores Relevantes](Actores-Relevantes)
-- [Diagrama de Contexto](Diagrama-de-Contexto)
+- [Objetivos y Criterios de Éxito](Objetivos-y-Criterios-de-Exito)
+- [Actores Relevantes y Diagrama de Contexto](Actores-Relevantes-y-Diagrama-de-Contexto)
 - [Modelo de Dominio](Modelo-de-Dominio)
