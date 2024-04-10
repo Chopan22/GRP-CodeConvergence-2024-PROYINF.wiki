@@ -1,0 +1,1 @@
+![](https://e7.pngegg.com/pngimages/59/615/png-clipart-diagram-domain-model-object-model-unified-modeling-language-conceptual-model-bookmarks-miscellaneous-angle.png)
