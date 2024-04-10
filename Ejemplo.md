@@ -1,1 +1,0 @@
-![Emeplo](https://github.com/Chopan22/GRP-CodeConvergence-2024-PROYINF/blob/main/image_2024-04-10_091404418.png "What did he say?")
