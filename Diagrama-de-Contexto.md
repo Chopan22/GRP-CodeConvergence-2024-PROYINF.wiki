@@ -1,1 +1,0 @@
-![](https://i.ytimg.com/vi/H7s_iVUZUg8/hqdefault.jpg)
