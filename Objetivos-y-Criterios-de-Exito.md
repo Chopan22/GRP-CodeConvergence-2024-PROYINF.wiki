@@ -7,5 +7,3 @@ Asegurarse de que la interfaz de usuario sea amigable y fácil de usar para los 
 
 Asegurar que la aplicación sea estable y tenga un rendimiento óptimo incluso cuando maneje grandes volúmenes de datos de imágenes médicas y consultas de búsqueda.
 
-
-![](https://c8.alamy.com/compes/2f4n58f/grupo-de-jovenes-emocionados-celebrando-el-logro-de-metas-el-primer-bombeo-y-divertirse-2f4n58f.jpg)
