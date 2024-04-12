@@ -1,5 +1,5 @@
 
-__(Objetivos y criterios de éxito, donde deberá incluir la información asociada a este punto.)__
+*(Objetivos y criterios de éxito, donde deberá incluir la información asociada a este punto.)*
 
 Los obejtivos de nuestro proyecto será facilitar la visualización de la cabecera DICOM dado el análisis de una imagen digital y en base a este análisis implementar un buscador para que el cliene pueda buscar información de la imágen a gusto.
 
