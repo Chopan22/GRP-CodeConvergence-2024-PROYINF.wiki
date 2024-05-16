@@ -6,3 +6,4 @@ Diagrama de secuencia 2. HU-200
 
 ![image](https://github.com/Chopan22/GRP-CodeConvergence-2024-PROYINF/assets/103473037/44482ef2-861c-442d-83a7-905e7cc61b76)
 
+Diagrama de secuencia 3. HU-300
