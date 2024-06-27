@@ -17,4 +17,4 @@ Como mencionamos anteriormente, la principal limitación que enfrentamos fue la 
 
 A continuación, dejaremos el video explicativo de nuestro proyecto hasta la fecha:
 
-[link](https://youtu.be/sIUw7D9X10w)
+[link](https://youtu.be/1fonPDsTTrs)
