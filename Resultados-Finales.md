@@ -16,3 +16,5 @@ Como desarrolladores de CodeConvergence, hemos trabajado para cumplir con las tr
 Como mencionamos anteriormente, la principal limitación que enfrentamos fue la falta de tiempo, debido a nuestros horarios individuales que variaban considerablemente. Esto dificultó la organización de reuniones y la dedicación necesaria al desarrollo del proyecto como grupo. Llegamos a la conclusión de que un proyecto se ejecuta de manera efectiva únicamente cuando el equipo asignado puede centrarse exclusivamente en él y lo considera una prioridad diaria.
 
 A continuación, dejaremos el video explicativo de nuestro proyecto hasta la fecha:
+
+[link](https://youtu.be/sIUw7D9X10w)
