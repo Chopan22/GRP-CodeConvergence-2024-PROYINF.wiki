@@ -4,7 +4,9 @@ En cuanto a objetivos, hemos alcanzado diversos aspectos que fueron planteados a
 
 * También, se creó el apartado de Login y SignUp, los cuales tienen la finalidad de darle acceso completo del software unicamente a radiólogos, lo cual asegura la confidencialidad y seguridad de los datos los pacientes tratados
 
-*Al momento de que un radiólogo este logueado, se cuenta con la posibilidad de añadir pacientes dentro de la base de datos de la cuenta logueada, esto con el fin de tener los datos de los pacientes ordenados, eliminando así el desorden que podría producir tener que trabajar con tantas imágenes a la vez
+* Al momento de que un radiólogo este logueado, se cuenta con la posibilidad de añadir pacientes dentro de la base de datos de la cuenta logueada, esto con el fin de tener los datos de los pacientes ordenados, eliminando así el desorden que podría producir tener que trabajar con tantas imágenes a la vez
+
+
 
 
 _**Expectativas Grupales**_
